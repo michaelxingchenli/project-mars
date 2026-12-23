@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Red Meridian</title>
+<meta name="claude:search" content="Red Meridian is a 3D colony survival and civilization-building strategy game on an alien, Earth-like globe. You land a small crew, place farms, mines and labs on hex tiles, research technology, send out scouts and survive winters, storms and night raids. It shows a rotating low-poly planet with crimson forests and teal seas. Similar to Civilization or RimWorld on a planet.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Unbounded:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="intro">
+<canvas id="view" aria-label="The planet. Drag to turn it, scroll to zoom, click a tile to inspect it."></canvas>
+
+<section id="start" aria-label="Choose a landing site">
+  <h1>Red Meridian</h1>
+  <p class="lead">Six colonists, one lander, a planet nobody has walked on. Feed them, keep them warm, hold the night, and find out what the ruins were for.</p>
+  <div id="loading">Charting the planet</div>
+  <div id="setup" hidden>
+    <h2>Landing site</h2>
+    <div id="sites"></div>
+    <p class="note">Or click any land on the globe.</p>
+    <h2>Difficulty</h2>
+    <div id="levels" class="seg" role="group" aria-label="Difficulty"></div>
+    <div class="row"><button id="land" class="main">Land here</button><button id="reroll">New planet</button></div>
+    <div class="row"><button id="resume" hidden>Continue last colony</button><button id="load">Load a save</button></div>
+  </div>
+</section>
+
+<header id="top"><div id="res"></div><div id="time"><div id="clock"></div><div id="speed" class="seg" role="group" aria-label="Game speed"></div><button id="menu">Menu</button></div></header>
+<aside id="side"><div id="goal"></div><div id="alert" role="status"></div><div id="log" aria-live="polite"></div></aside>
+<aside id="panel" hidden></aside>
+<div id="hint" hidden></div>
+<footer id="dock"><div id="tools"><button id="b-tech">Research</button><button id="b-crew">Crews</button><button id="b-home">Home</button></div><div id="cards"></div></footer>
+<div id="modal" hidden><div id="sheet" role="dialog" aria-modal="true" tabindex="-1"></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="sim.js"></script>
+<script src="models.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

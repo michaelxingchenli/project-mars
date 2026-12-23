@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "red-meridian", "runtimeExecutable": "python3", "runtimeArgs": ["-m", "http.server", "8741", "--directory", "red-meridian"], "port": 8741 }
+  ]
+}
